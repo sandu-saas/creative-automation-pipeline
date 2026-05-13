@@ -1,0 +1,42 @@
+# ─────────────────────────────────────────────────────────────────────────────
+# Campaign Brief: Southeast Asia Launch
+# Company: Global Consumer Goods Co.
+# ─────────────────────────────────────────────────────────────────────────────
+
+campaign:
+  target_region: "Southeast Asia"
+  target_market: "Singapore, Malaysia, Thailand"
+  target_audience: "Urban millennials aged 25-35, health-conscious, mobile-first"
+  campaign_message: "Fresh taste, every morning."
+  language: "en"
+  tone: "warm, energetic, aspirational"
+
+products:
+  - id: product_a
+    name: "Morning Blend Coffee"
+    description: >
+      A smooth, rich arabica coffee blend crafted for the modern professional.
+      Deep roasted with hints of chocolate and caramel. Perfect for a focused
+      morning start.
+    image: null  # No local asset — will be generated via OpenAI image generation
+
+  - id: product_b
+    name: "Green Tea Elixir"
+    description: >
+      Premium Japanese matcha green tea with a hint of jasmine blossom.
+      Lightly sweetened, antioxidant-rich, and beautifully refreshing.
+      The mindful choice for afternoon energy.
+    image: null  # No local asset — will be generated via OpenAI image generation
+
+brand:
+  primary_color: "#1A3C5E"        # Deep navy blue — brand primary
+  secondary_color: "#F5A623"      # Warm amber — brand accent
+  logo_path: "assets/brand/logo.png"
+  font: "Helvetica Neue Bold"
+  prohibited_words:
+    - "free"
+    - "guaranteed"
+    - "best in the world"
+    - "number one"
+    - "miracle"
+    - "cure"

@@ -1,0 +1,42 @@
+# ─────────────────────────────────────────────────────────────────────────────
+# Campaign Brief: European Market
+# Company: Global Consumer Goods Co.
+# ─────────────────────────────────────────────────────────────────────────────
+
+campaign:
+  target_region: "Western Europe"
+  target_market: "UK, Germany, France"
+  target_audience: "Active adults aged 30-45, wellness-focused, sustainability-minded"
+  campaign_message: "Fuel your day, the natural way."
+  language: "en"
+  tone: "sophisticated, clean, premium"
+
+products:
+  - id: product_c
+    name: "Oat Milk Latte"
+    description: >
+      Creamy oat milk blended with single-origin Colombian espresso.
+      Barista-crafted, plant-based, and sustainably sourced.
+      A guilt-free indulgence for every morning.
+    image: null  # Will be generated via OpenAI image generation
+
+  - id: product_d
+    name: "Protein Berry Smoothie"
+    description: >
+      A vibrant blend of wild berries, whey protein, and Greek yogurt.
+      25g of protein per serving. No artificial sweeteners.
+      Designed for peak morning performance.
+    image: null  # Will be generated via OpenAI image generation
+
+brand:
+  primary_color: "#2D6A4F"        # Forest green — European campaign variant
+  secondary_color: "#B7E4C7"      # Soft mint — accent
+  logo_path: "assets/brand/logo.png"
+  font: "Helvetica Neue Bold"
+  prohibited_words:
+    - "free"
+    - "guaranteed"
+    - "clinically proven"
+    - "slimming"
+    - "weight loss"
+    - "detox"

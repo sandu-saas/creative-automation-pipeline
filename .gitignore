@@ -1,0 +1,29 @@
+# Environment variables — never commit API keys
+.env
+
+# Generated outputs — too large for git
+outputs/
+logs/
+
+# Assets — generated product images (may be proprietary)
+assets/product_*/generated.png
+
+# Python
+__pycache__/
+**/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# OS
+.DS_Store
+**/.DS_Store
+Thumbs.db
